@@ -96,10 +96,8 @@ $env:TMPDIR = 'D:\MSI\lab1\project\results'
 
 **Wniosek.** Wynik potwierdził moje przewidywanie. Stary raport pokazywał 5 `ham` i 3 `spam`, a po ponownym uruchomieniu skrypt zapisał 4 `ham` i 4 `spam`. Oba raporty zawierały łącznie 8 wiadomości. SHA-256 z nowego raportu zgadzał się z aktualnym CSV, a skrót ze starego odpowiadał pierwotnej wersji zapisanej w manifeście.
 
-**Potwierdzenie w sesjach.** W [zapisie głównej sesji](sesje/01-sesja-laboratorium.md) są widoczne polecenia, kody wyjścia i oba odczytane raporty JSON. Wersje plików można też porównać bezpośrednio: [przed zmianą](exercise-summary-before-label-change.json) i [po zmianie](exercise-summary.json).
+**Potwierdzenie w sesji.** [Zapis głównej sesji](sesje/01-rollout-2026-11-04T08-25-45-01a1a573-17ea-7991-a5f3-87ae214cb25e.jsonl) zawiera polecenia, kody wyjścia i oba odczytane raporty JSON. Raporty są dostępne także jako pliki [sprzed zmiany](exercise-summary-before-label-change.json) i [po zmianie](exercise-summary.json).
 
 ## Załączniki
 
-**Zapis sesji.** [01 – wykonanie laboratorium](sesje/01-sesja-laboratorium.md). Dołączono eksport głównej sesji z Codexa w formacie Markdown.
-
-**Commit z plikami oddania.** [b6c4e07 – pliki laboratorium 1](https://github.com/SleepingSurfer/Metody-Sztucznej-Inteligencji/commit/b6c4e077aa77f029f4f556929c722fcca3e04119).
+**Zapis sesji.** [01 – wykonanie laboratorium](sesje/01-rollout-2026-11-04T08-25-45-01a1a573-17ea-7991-a5f3-87ae214cb25e.jsonl). Oryginalny plik sesji Codexa w formacie JSONL.

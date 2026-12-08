@@ -6,6 +6,8 @@
 
 [Polecenie Laboratorium 2](https://agents-ml-course-2026.czuba-przemyslaw.chatgpt.site/lab-2)
 
+[Zapisy sesji Codexa w kolejności pracy](sesje/) · [Mini-obrona i rozmowa o oddaniu](sesje/05-rollout-2026-12-07T23-55-56-01a25238-9917-77e1-b45a-cded2c841251_01a252b8-9032-78a1-a5b9-6bde4db2d324.jsonl)
+
 ## 1. Cel i zakres
 
 Lokalny prototyp ma przypisywać wiadomości do klasy `spam` lub `ham` na podstawie tematu i treści. Wynikiem jest etykieta, którą można pokazać użytkownikowi lub dołączyć do raportu. Prototyp pracuje na wiadomościach przekazanych w pliku, bez podłączania do skrzynki ani usuwania poczty.
